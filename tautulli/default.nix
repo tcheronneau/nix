@@ -9,7 +9,7 @@
 
 buildPythonApplication rec {
   pname = "Tautulli";
-  version = "2.19.1";
+  version = "2.19.2";
   pyproject = false;
 
   pythonPath = [ setuptools ];
@@ -22,7 +22,7 @@ buildPythonApplication rec {
     owner = "Tautulli";
     repo = "Tautulli";
     tag = "v${version}";
-    sha256 = "sha256-6ObEmi3J2PfcrQ4pKZu00H5LapLpC/dIYHf+EtMuKag=";
+    sha256 = "sha256-iMNBmqdyLVwlR7DapqXDFDrUHrwKzsbVHXiQnfPcjrA=";
   };
 
   installPhase = ''

@@ -13,7 +13,7 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "qui";
-  version = "1.37.0";
+  version = "1.38.0";
   src = fetchFromGitHub {
     owner = "autobrr";
     repo = "qui";

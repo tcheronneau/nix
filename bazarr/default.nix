@@ -2,13 +2,13 @@
 
 stdenv.mkDerivation rec {
   pname = "bazarr";
-  version = "1.6.2";
+  version = "1.6.3";
 
   sourceRoot = ".";
 
   src = fetchurl {
     url = "https://github.com/morpheus65535/bazarr/releases/download/v${version}/bazarr.zip";
-    sha256 = "sha256-gtHGHqhQiyhQPYIL1ZJDYMxQNGfn3lH6KSBcrDTCYns=";
+    sha256 = "sha256-leFVgen3ZO+VYJXzWT/6IanuthNFsFz9uZNniXgn+SE=";
   };
 
   nativeBuildInputs = [ unzip makeWrapper ];

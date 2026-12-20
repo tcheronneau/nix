@@ -16,14 +16,14 @@ let
   }."${stdenv.hostPlatform.system}" or (throw "Unsupported system: ${stdenv.hostPlatform.system}");
 
   hash = {
-    x64-linux_hash = "sha256-6cZv09LF6UylHiSV656Z7hYATcOWysTnSQXRQI/jF2c=";
-    arm64-linux_hash = "sha256-HnQmLPlV7mC4CR0QChCdZkAuV4bt5fO2j6dzR9ViF0o=";
-    x64-osx_hash = "sha256-2yelR1QA3OrWMIUvOioD1VnPSeQVIAoJ9Ukz4cM3X8I=";
+    x64-linux_hash = "sha256-cJl7cXhzI2h5yZcUHVLTD3Z6rY9cC9sjBVkmKnxnVZM=";
+    arm64-linux_hash = "sha256-SytkTi3Jvju+00ktxZPCxitXTfGzeLCYcB3ZGazLMbg=";
+    x64-osx_hash = "sha256-kCQZsaCpV0snnAhz3ok+1vVCx3CPGbHgFbgENIIEmXs=";
   }."${arch}-${os}_hash";
 
 in stdenv.mkDerivation rec {
   pname = "prowlarr";
-  version = "3.1.0.5799";
+  version = "3.2.1.5871";
 
   src = fetchurl {
     url = "https://github.com/Prowlarr/Prowlarr/releases/download/v${version}/Prowlarr.master.${version}.${os}-core-${arch}.tar.gz";
